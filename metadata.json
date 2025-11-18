@@ -1,0 +1,7 @@
+{
+  "name": "Nova Studio MVP1",
+  "description": "A dynamic and versatile productivity suite powered by Google's Gemini API, offering AI-powered tools for trends analysis, conversational AI, and creative brainstorming.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
